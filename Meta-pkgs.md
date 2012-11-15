@@ -8,3 +8,4 @@ Pros:
 
 Cons:
  - Several meta ebuilds only for dependencies
+ - When uninstalling the installer this also removes the global launcher (/usr/bin/steam) which is needed for the URLs to work, so keeping it installed does make sense
